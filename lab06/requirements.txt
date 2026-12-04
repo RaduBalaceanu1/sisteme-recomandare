@@ -1,0 +1,2 @@
+recombee-api-client==6.3.1
+pandas==2.3.3
